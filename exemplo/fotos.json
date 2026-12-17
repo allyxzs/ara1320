@@ -1,0 +1,82 @@
+[
+  {
+    "id": "retrato-avo",
+    "title": "Grandmother's studio portrait",
+    "year": 1948,
+    "technique": "gelatin silver",
+    "condition": 4,
+    "context": 5,
+    "peopleKnown": true,
+    "digitized": true
+  },
+  {
+    "id": "porto-1962",
+    "title": "Harbour workers at dawn",
+    "year": 1962,
+    "technique": "gelatin silver",
+    "condition": 3,
+    "context": 4,
+    "peopleKnown": false,
+    "digitized": true
+  },
+  {
+    "id": "rua-1910",
+    "title": "Main street, glass negative",
+    "year": 1910,
+    "technique": "glass negative",
+    "condition": 2,
+    "context": 5,
+    "peopleKnown": false,
+    "digitized": false
+  },
+  {
+    "id": "familia-praia",
+    "title": "Family at the beach",
+    "year": 1971,
+    "technique": "colour print",
+    "condition": 4,
+    "context": 3,
+    "peopleKnown": true,
+    "digitized": true
+  },
+  {
+    "id": "casamento",
+    "title": "Wedding group, hand-coloured",
+    "year": 1955,
+    "technique": "hand-coloured",
+    "condition": 3,
+    "context": 5,
+    "peopleKnown": true,
+    "digitized": false
+  },
+  {
+    "id": "fabrica",
+    "title": "Factory floor panorama",
+    "year": 1936,
+    "technique": "gelatin silver",
+    "condition": 2,
+    "context": 3,
+    "peopleKnown": false,
+    "digitized": false
+  },
+  {
+    "id": "escola-1988",
+    "title": "School class photo",
+    "year": 1988,
+    "technique": "colour print",
+    "condition": 5,
+    "context": 4,
+    "peopleKnown": true,
+    "digitized": true
+  },
+  {
+    "id": "tintype",
+    "title": "Tintype of two brothers",
+    "year": 1892,
+    "technique": "tintype",
+    "condition": 3,
+    "context": 2,
+    "peopleKnown": false,
+    "digitized": false
+  }
+]
